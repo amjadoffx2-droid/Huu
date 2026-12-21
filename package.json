@@ -1,0 +1,16 @@
+
+{
+  "name": "autobahn-duell-server",
+  "version": "1.0.0",
+  "description": "Autobahn Duell Multiplayer Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
